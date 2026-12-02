@@ -1,0 +1,27 @@
+.dash-form select{width:100%;padding:12px;border-radius:8px;border:1px solid var(--line);background:#091329;color:#fff;font:inherit;font-size:13px;outline:none}
+.dash-form select:focus{border-color:var(--blue)}
+.dash-form input[type=checkbox]{width:auto}
+.pj-check{display:flex!important;grid-template-columns:none!important;align-items:center;gap:10px!important;font-size:13px!important;color:#dce5ff!important}
+.pj-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+.pj-add{display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border-radius:9px;background:linear-gradient(100deg,#318dff,#8863f5);color:#fff;font-size:13px;font-weight:700}
+.pj-item{display:flex;align-items:center;gap:14px;padding:14px;background:#0e1932;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;flex-wrap:wrap}
+.pj-thumb{width:64px;height:48px;border-radius:8px;object-fit:cover;background:#091329;border:1px solid var(--line)}
+.pj-thumb-empty{width:64px;height:48px;border-radius:8px;border:1px dashed #7794d977;display:grid;place-items:center;font-size:9px;color:#8fa4d0}
+.pj-info{display:grid;gap:5px}
+.pj-title{font:600 15px 'Space Grotesk';color:#fff}
+.pj-meta{display:flex;gap:8px;flex-wrap:wrap}
+.pj-badge{font:400 9px 'DM Mono',monospace;letter-spacing:1px;padding:4px 8px;border-radius:6px;background:#1b2a4b;color:#c5d5f7}
+.pj-badge.live{background:#12382f;color:#6ee0b8}
+.pj-badge.draft{background:#3a2c12;color:#f3c277}
+.pj-badge.star{background:#2d2459;color:#c8b6ff}
+.pj-spacer{flex:1}
+.pj-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 11px;border-radius:8px;border:1px solid var(--line);background:#13203f;color:#d7e3ff;font-size:12px;cursor:pointer}
+.pj-btn:hover{background:#1a2c55}
+.pj-btn.danger{color:#ff9aa8}
+.pj-btn:disabled{opacity:.6;cursor:wait}
+.pj-empty{border:1px dashed #7794d955;border-radius:12px;padding:22px;font-size:13px;color:#a8bcf0}
+.pj-image{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.pj-image img{width:160px;height:100px;border-radius:10px;object-fit:cover;border:1px solid var(--line);background:#091329}
+.pj-image .empty{width:160px;height:100px;border-radius:10px;border:1px dashed #7794d977;display:grid;place-items:center;font-size:11px;color:#8fa4d0}
+.pj-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pj-cancel{font-size:13px;color:#b7c5e6}

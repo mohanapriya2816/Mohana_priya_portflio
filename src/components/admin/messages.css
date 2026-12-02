@@ -1,0 +1,9 @@
+.msg-item{background:#0e1932;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
+.msg-item.unread{border-color:#3d78d8;box-shadow:inset 3px 0 0 #4aa8ff}
+.msg-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.msg-name{font:600 15px 'Space Grotesk';color:#fff}
+.msg-email{font-size:12px;color:#9db6ff}
+.msg-date{font-size:11px;color:#8fa4d0;margin-left:auto}
+.msg-new{font:400 9px 'DM Mono',monospace;letter-spacing:1px;padding:4px 8px;border-radius:6px;background:#17386b;color:#9fd0ff}
+.msg-text{white-space:pre-wrap;word-break:break-word;font-size:14px;line-height:1.7;color:#d7e3ff;margin:0 0 12px}
+.msg-actions{display:flex;gap:8px;flex-wrap:wrap}

@@ -1,0 +1,42 @@
+.dash{min-height:100vh;display:grid;grid-template-columns:250px 1fr;background:var(--bg)}
+.dash-side{position:sticky;top:0;height:100vh;padding:26px 18px;background:#0a1228;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.dash-brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk';font-size:16px;margin-bottom:22px;padding:0 8px}
+.dash-brand span{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--violet));color:#071024;font-weight:800;font-size:13px}
+.dash-link{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:9px;font-size:13px;color:#b7c5e6}
+.dash-link:hover{background:#13203f;color:#fff}
+.dash-link.active{background:#17284e;color:#fff;box-shadow:inset 3px 0 0 var(--blue)}
+.dash-link.soon{opacity:.45;cursor:not-allowed}
+.dash-link.soon:hover{background:transparent;color:#b7c5e6}
+.dash-link small{margin-left:auto;font-size:9px;font-family:'DM Mono',monospace;letter-spacing:1px;color:#8fa4d0}
+.dash-spacer{flex:1}
+.dash-signout{width:100%;display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:9px;background:transparent;border:1px solid var(--line);color:#c9d6f3;font-size:13px;cursor:pointer}
+.dash-signout:hover{background:#13203f}
+.dash-main{padding:42px 48px 80px;max-width:980px;width:100%}
+.dash-main h1{font-size:40px;margin:0 0 8px;letter-spacing:-1.5px}
+.dash-sub{color:var(--muted);font-size:13px;line-height:1.7;margin-bottom:30px}
+.dash-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.dash-card{background:linear-gradient(145deg,#101c37,#0b142b);border:1px solid var(--line);border-radius:14px;padding:22px}
+.dash-card h3{font:600 17px 'Space Grotesk';margin:0 0 6px}
+.dash-card p{font-size:12px;color:var(--muted);line-height:1.6;margin:0}
+.dash-card a{display:inline-block;margin-top:14px;font-size:12px;color:var(--blue)}
+.dash-form{display:grid;gap:18px}
+.dash-form section{background:#0e1932;border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;gap:16px}
+.dash-form h2{font:600 18px 'Space Grotesk';letter-spacing:0;margin:0}
+.dash-form label{display:grid;gap:7px;font-size:12px;color:#c6d4f1}
+.dash-form input,.dash-form textarea{width:100%;padding:12px;border-radius:8px;border:1px solid var(--line);background:#091329;color:#fff;font:inherit;font-size:13px;outline:none}
+.dash-form textarea{min-height:110px;resize:vertical;line-height:1.6}
+.dash-form input:focus,.dash-form textarea:focus{border-color:var(--blue)}
+.dash-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.dash-btn{display:inline-flex;align-items:center;gap:9px;padding:13px 18px;border:0;border-radius:9px;background:linear-gradient(100deg,#318dff,#8863f5);color:#fff;font-weight:700;font-size:13px;cursor:pointer;width:max-content}
+.dash-btn:disabled{opacity:.6;cursor:wait}
+.dash-note{font-size:12px;color:#a9cfff}
+.dash-error{font-size:12px;color:#ff9aa8}
+.dash-photo{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.dash-photo img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:center 25%;border:1px solid var(--line);background:#091329}
+.dash-photo .empty{width:96px;height:96px;border-radius:50%;border:1px dashed #7794d977;display:grid;place-items:center;font-size:10px;color:#8fa4d0}
+.dash-file{display:inline-flex;align-items:center;gap:9px;padding:11px 15px;border-radius:9px;border:1px solid var(--line);background:#13203f;color:#d7e3ff;font-size:12px;cursor:pointer}
+.dash-file input{display:none}
+.dash-hint{font-size:11px;color:#8fa4d0;line-height:1.6}
+.dash-resume a{color:var(--blue);font-size:12px}
+@media(max-width:820px){.dash{grid-template-columns:1fr}.dash-side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;padding:14px}.dash-brand{width:100%;margin-bottom:6px}.dash-spacer{display:none}.dash-main{padding:26px 20px 60px}.dash-cards,.dash-row{grid-template-columns:1fr}.dash-link small{display:none}}
+.dash-form label.dash-file{display:inline-flex;width:max-content}
